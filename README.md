@@ -29,91 +29,91 @@
 - **Коли:** на початку відео або перед великим reveal.
 - **Навіщо:** нарощує напругу й чіпляє увагу в перші 1–2 секунди.
 - **Приклад:** «Ти помітила…» → пауза → riser → хук влучає.
-- **Шукати:** `riser` · [наш варіант](https://freesound.org/people/rubenrox/sounds/487698/)
+- **Шукати:** `riser` · [Скачати](https://freesound.org/people/rubenrox/sounds/487698/)
 
 ### 2. Pop
 - **Коли:** коли на екрані з'являється текст або елемент.
 - **Навіщо:** підкреслює ключові слова й робить контент інтерактивним.
 - **Приклад:** кожен новий пункт списку з'являється з pop.
-- **Шукати:** `ui pop` · [наш варіант](https://freesound.org/people/Qvantor/sounds/878253/)
+- **Шукати:** `ui pop` · [Скачати](https://freesound.org/people/Qvantor/sounds/878253/)
 
 ### 3. Swish / Whoosh
 - **Коли:** під час руху об'єкта або переходу між сценами.
 - **Навіщо:** додає плавності й динаміки монтажу.
 - **Приклад:** ковзний перехід до нового кліпу чи картинки.
-- **Шукати:** `whoosh swish` · [наш варіант (довгий, вирізай один удар)](https://freesound.org/people/sorce/sounds/402287/)
+- **Шукати:** `whoosh swish` · [Скачати (довгий, вирізай один удар)](https://freesound.org/people/sorce/sounds/402287/)
 
 ### 4. Camera shutter
 - **Коли:** при зміні кліпів, поз, образів або локацій.
 - **Навіщо:** додає енергії «клацання» й збігається з візуальним переходом.
 - **Приклад:** різкий перехід між «до» й «після».
-- **Шукати:** `camera shutter` · [наш варіант (збірка, вирізай один)](https://freesound.org/people/justamudkip/sounds/854742/)
+- **Шукати:** `camera shutter` · [Скачати (збірка, вирізай один)](https://freesound.org/people/justamudkip/sounds/854742/)
 
 ### 5. Click
 - **Коли:** коли змінюється текст на екрані, особливо в швидких пунктах.
 - **Навіщо:** привчає глядача стежити за кожним новим повідомленням.
 - **Приклад:** речення зникло → click → з'явилася наступна фраза.
-- **Шукати:** `mouse click` · [наш варіант](https://freesound.org/people/Pixeliota/sounds/678248/)
+- **Шукати:** `mouse click` · [Скачати](https://freesound.org/people/Pixeliota/sounds/678248/)
 
 ### 6. Typewriter / Keyboard
 - **Коли:** коли текст з'являється рядок за рядком.
 - **Навіщо:** виглядає навмисно, привертає увагу до слів, додає історії настрою.
 - **Приклад:** підпис «Що я хотіла б знати до того, як почала знімати рілси…».
-- **Шукати:** `typewriter typing` · [наш варіант (довгий, вирізай)](https://freesound.org/people/nvmbky/sounds/801121/)
+- **Шукати:** `typewriter typing` · [Скачати (довгий, вирізай)](https://freesound.org/people/nvmbky/sounds/801121/)
 
 ### 7. Clock / Timer ticking
 - **Коли:** на фоні фраз «це займе 30 секунд» або «менше ніж за хвилину».
 - **Навіщо:** додає терміновості й веде до фінальної вигоди.
 - **Приклад:** годинник тікає на фоні, поки ти перелічуєш кроки.
-- **Шукати:** `clock ticking` · [наш варіант](https://freesound.org/people/blukotek/sounds/412751/)
+- **Шукати:** `clock ticking` · [Скачати](https://freesound.org/people/blukotek/sounds/412751/)
 
 ### 8. Ping
 - **Коли:** коли озвучуєш головну думку чи пораду.
 - **Навіщо:** сигналізує глядачу: «це важливо».
 - **Приклад:** «То який трюк? Групуй монтаж. DING».
-- **Шукати:** `notification ping` · [наш варіант](https://freesound.org/people/LilMati/sounds/495650/)
+- **Шукати:** `notification ping` · [Скачати](https://freesound.org/people/LilMati/sounds/495650/)
 
 ### 9. Boom / Bass hit
 - **Коли:** на візуальних панчлайнах, біт-дропах, «до/після».
 - **Навіщо:** дає удар і тримає емоційну увагу.
 - **Приклад:** «А результат? BOOM» → показуєш готове відео.
-- **Шукати:** `cinematic boom bass hit` · [наш варіант](https://freesound.org/people/xkeril/sounds/671306/)
+- **Шукати:** `cinematic boom bass hit` · [Скачати](https://freesound.org/people/xkeril/sounds/671306/)
 
 ### 10. Sparkle / Chime
 - **Коли:** для естетичних reveal і приємних моментів.
 - **Навіщо:** робить контент «завершеним» і трохи магічним.
 - **Приклад:** зміна образу чи reveal монтажу → sparkle.
-- **Шукати:** `sparkle chime` · [наш варіант](https://freesound.org/people/Qvantor/sounds/880771/)
+- **Шукати:** `sparkle chime` · [Скачати](https://freesound.org/people/Qvantor/sounds/880771/)
 
 ### 11. Record scratch
 - **Коли:** на різкій зупинці, «стоп, що?» або несподіваному повороті.
 - **Навіщо:** ламає ритм і дає комічну паузу.
 - **Приклад:** «Усі кажуть, що треба постити щодня… *scratch* … ні».
-- **Шукати:** `record scratch` · [наш варіант](https://freesound.org/people/LiftPizzas/sounds/610676/)
+- **Шукати:** `record scratch` · [Скачати](https://freesound.org/people/LiftPizzas/sounds/610676/)
 
 ### 12. Glitch transition
 - **Коли:** на технологічних, «цифрових» переходах і при розбитті кадру.
 - **Навіщо:** додає сучасного, «хакерського» драйву.
 - **Приклад:** перехід до скрінрекордингу чи інтерфейсу.
-- **Шукати:** `glitch transition` · [наш варіант](https://freesound.org/people/brktkrgll/sounds/856168/)
+- **Шукати:** `glitch transition` · [Скачати](https://freesound.org/people/brktkrgll/sounds/856168/)
 
 ### 13. Ka-ching
 - **Коли:** коли говориш про гроші, дохід, оплату чи результат.
 - **Навіщо:** миттєво асоціюється з виграшем.
 - **Приклад:** «Це принесло мені…» → ka-ching.
-- **Шукати:** `cash register ka-ching` · [наш варіант](https://freesound.org/people/Qvantor/sounds/878619/)
+- **Шукати:** `cash register ka-ching` · [Скачати](https://freesound.org/people/Qvantor/sounds/878619/)
 
 ### 14. Heartbeat
 - **Коли:** у напружених моментах перед розв'язкою.
 - **Навіщо:** створює тривогу й суспензу.
 - **Приклад:** пауза перед відповіддю «і ось що вийшло…».
-- **Шукати:** `heartbeat` · [наш варіант](https://freesound.org/people/loudernoises/sounds/332819/)
+- **Шукати:** `heartbeat` · [Скачати](https://freesound.org/people/loudernoises/sounds/332819/)
 
 ### 15. Level up / Success
 - **Коли:** при досягненні результату чи завершенні кроку.
 - **Навіщо:** дає відчуття перемоги й винагороди.
 - **Приклад:** фінальний крок туторіалу виконано.
-- **Шукати:** `success level up` · [наш варіант](https://freesound.org/people/Beetlemuse/sounds/528958/)
+- **Шукати:** `success level up` · [Скачати](https://freesound.org/people/Beetlemuse/sounds/528958/)
 
 ## Знайшов ще крутий звук?
 Додай його у спільну папку за правилом назви вище й напиши про нього команді.
